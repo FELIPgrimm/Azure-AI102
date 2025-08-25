@@ -1,0 +1,69 @@
+1. Contextualização do Programa
+
+Walter inicia explicando o FAEG (Fundo de Apoio ao Estudante de Graduação):
+
+É financiado por parte da mensalidade dos alunos.
+
+Professores submetem propostas em editais e, quando aprovadas, os cursos são oferecidos como benefício adicional aos estudantes.
+
+O curso atual faz parte desse programa.
+
+Menciona que as aulas são gravadas e disponibilizadas no Teams, podendo ser assistidas ao vivo ou posteriormente.
+
+2. Estrutura dos Cursos
+
+Cursos oferecidos no ciclo:
+
+AZ-900 (Fundamentos de Azure) – iniciado no dia anterior.
+
+AI-102 (AI Engineering) – aula em andamento.
+
+Cloud Foundations (AWS) – ministrado às quartas-feiras, também das 18h às 19h.
+
+Local de encontro presencial: laboratório SER 326 e 324.
+
+Todos os cursos seguem o mesmo formato: síncronos + gravados no Teams.
+
+3. Introdução a Modelos de Linguagem (ChatGPT, Copilot, etc.)
+
+Walter contextualiza como funcionam os prompts em modelos de linguagem:
+
+User Prompt → o que o usuário digita.
+
+System Prompt → instruções ocultas que definem o comportamento do modelo (ex.: “responda como professor para alunos, de forma concisa”).
+
+Explica que essa organização de prompts faz parte do conceito de Prompt Engineering.
+
+4. Geração de Texto e Alucinações
+
+O modelo processa o prompt palavra por palavra (tokens), gerando a saída com base em probabilidades.
+
+O processo continua até atingir um token de parada.
+
+Problema comum: alucinações → quando o modelo continua tentando gerar texto, mesmo sem base, produzindo informações incorretas.
+
+Possível solução: limitar o tamanho da resposta via system prompt (ex.: “responda em até 100 palavras”).
+
+5. Memória dos Modelos
+
+O modelo não tem memória própria.
+
+Quem armazena o histórico da conversa é a aplicação que roda o modelo (ex.: ChatGPT, Copilot).
+
+No caso do ChatGPT (OpenAI) e soluções Microsoft, geralmente é utilizado um banco como o Cosmos DB para guardar interações.
+
+Isso explica porque a aplicação “lembra” de perguntas anteriores: não é o modelo em si, mas a interface que envia novamente o histórico na janela de contexto.
+
+Ressalta a limitação da janela de contexto: em longas conversas, apenas as últimas interações são enviadas ao modelo.
+
+6. Encerramento
+
+Reforça a importância de responder à chamada.
+
+Agradece a participação dos alunos.
+
+Indica a continuidade do curso na semana seguinte.
+
+📌 Sugestão de Título
+
+"Introdução ao Curso de AI Engineering – FAEG, Estrutura dos Cursos e Fundamentos de Modelos de Linguagem (19/08/2025)"
